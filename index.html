@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Shooter Adventure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <canvas id="starfield"></canvas>
+        <div id="splashScreen">
+            <h1>Space Shooter Adventure</h1>
+            <p>Rules:</p>
+            <ul>
+                <li>Use ← and → to move your fighter.</li>
+                <li>Press ↑ to shoot lasers.</li>
+                <li>Destroy enemies for points.</li>
+                <li>If 3 enemies pass, you lose. Good luck!</li>
+            </ul>
+        </div>
+        <div id="scoreBoard">Score: 0 | Lives: <span id="lives">3</span> <button id="pauseBtn">Pause</button></div>
+        <div id="game-area">
+            <div id="player"></div>
+        </div>
+        <div id="gameOverScreen">
+            <h2>Game Over</h2>
+            <div id="finalScore"></div>
+            <button id="restartBtn">Restart</button>
+        </div>
+        <script src="script.js"></script>
+        <link rel="stylesheet" href="game-elements.css">
+</body>
+</html>
